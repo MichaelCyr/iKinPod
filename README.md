@@ -9,6 +9,7 @@ iKinPod supports offline playback from internal storage as well as streaming fro
 
 ## Features
 
+- **Home Screen Shortcut:** Launches directly from the Kindle Home library grid with a single tap (in addition to KUAL menu integration).
 - **Offline Local Playback:** Play audio files directly from `/mnt/us/music/` or `/mnt/us/podcasts/` with no network or server required.
 - **Battery-Saving PCM/WAV Playback:** Streams uncompressed PCM and WAV straight to the Kindle's ALSA/PulseAudio hardware buffer with near-zero CPU decode overhead.
 - **Self-Hosted Streaming & USBNet:** Stream over local Wi-Fi (HTTP) or tether non-Wi-Fi Kindles (such as the K2/K2i) over USBNet (`192.168.2.1`) without using up internal flash storage.
